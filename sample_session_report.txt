@@ -1,0 +1,19 @@
+----------------------------------------------------------------------
+TRADESMART INVESTMENT PLATFORM - SESSION REPORT
+----------------------------------------------------------------------
+Client Name: Alex Trader
+Total Transactions: 6
+
+--- ACCOUNT INFORMATION ---
+Starting Balance: $0.00
+Ending Balance: $850.00
+Net Change: $850.00
+
+--- TRANSACTION SUMMARY ---
+Total Deposits: $1000.00
+Total Withdrawals: $150.00
+
+--- TRADING ACTIVITY ---
+All stock positions closed this session.
+Traded Stock: TSLA
+Total Realized Profit: $50.00

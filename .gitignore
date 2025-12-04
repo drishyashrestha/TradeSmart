@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment folders
+venv/
+.env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# macOS metadata (if you use a Mac)
+.DS_Store
+
+# Program-generated session report
+tradesmart_session_reports.txt
