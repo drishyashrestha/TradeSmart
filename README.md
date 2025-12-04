@@ -60,16 +60,16 @@ Each session creates a permanent record for tracking and review.
 ---
 
 ## 📂 Repository Structure
+
+```text
 TradeSmart/
-│
-├── tradesmart.py 
-├── sample_session_report.txt 
-├── README.md 
-├── LICENSE 
-└── .gitignore 
+├── tradesmart.py
+├── sample_session_report.txt
+├── README.md
+├── LICENSE
+└── .gitignore
+```
 
-
----
 
 ## 🖥 How to Run
 
